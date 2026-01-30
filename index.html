@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tattoo Studio - Template para Tatuadores</title>
+    <meta name="description" content="Template profissional para portfólio e agendamento de tatuagens">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+    <!-- Fontes locais (opcional - adicione suas próprias fontes) -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&family=Cinzel:wght@400;600&family=Crimson+Text:ital@0;1&display=swap" rel="stylesheet"> -->
+    <!-- Ícones locais (opcional - use SVGs ou fontes locais) -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Calendar API (Opcional) -->
+    <!-- <script src="https://apis.google.com/js/api.js"></script> -->
+    <!-- <script src="https://accounts.google.com/gsi/client" async defer></script> -->
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Tattoo Studio</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#aftercare" class="nav-link">Cuidados</a></li>
+                    <li><a href="#schedule" class="nav-link">Agendar</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Tattoo Studio</h1>
+            <p class="hero-subtitle">Arte que marca sua história</p>
+            <div class="hero-buttons">
+                <a href="#schedule" class="btn btn-primary">Agendar Horário</a>
+                <a href="#" class="btn btn-secondary">
+                    <span>📱 WhatsApp</span>
+                </a>
+                <a href="#" class="btn btn-secondary">
+                    <span>📷 Instagram</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre o Artista</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Template profissional para tatuadores exibirem seu portfólio e gerenciarem agendamentos. Personalize com suas próprias informações, fotos e contatos.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>Tatuagens</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Anos de Experiência</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Satisfação</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfólio</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="cybertribal">Cyber Tribal</button>
+                <button class="filter-btn" data-filter="fineline">Fine Line</button>
+                <button class="filter-btn" data-filter="escrita">Escrita</button>
+                <button class="filter-btn" data-filter="fechamento">Fechamentos</button>
+                <button class="filter-btn" data-filter="floral">Floral</button>
+                <button class="filter-btn" data-filter="realismo">Realismo</button>
+                <button class="filter-btn" data-filter="oldschool">Old School</button>
+                <button class="filter-btn" data-filter="outros">Outros</button>
+            </div>
+            <div class="portfolio-gallery">
+                <!-- Portfolio Será Add Automático aqui pelo JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Aftercare Section -->
+    <section id="aftercare" class="aftercare">
+        <div class="container">
+            <h2 class="section-title">Cuidados com a Tattoo</h2>
+            <div class="aftercare-content">
+                <div class="care-cards">
+                    <div class="care-card">
+                        <div class="care-icon">
+                            <span>🩹</span>
+                        </div>
+                        <h3>Primeiros 3 Dias</h3>
+                        <ul>
+                            <li>Lavar 3 ao dia somente com água fria corrente</li>
+                            <li>Ficar bem seca (normal)</li>
+                            <li>Secar com papel toalha apalpando</li>
+                        </ul>
+                    </div>
+                    <div class="care-card">
+                        <div class="care-icon">
+                            <span>🛡️</span>
+                        </div>
+                        <h3>1 Semana</h3>
+                        <ul>
+                            <li>Após o 4º dia começar a usar pomada hidratante</li>
+                            <li>Evitar sol, piscina e mar</li>
+                            <li>Usar roupas leves</li>
+                        </ul>
+                    </div>
+                    <div class="care-card">
+                        <div class="care-icon">
+                            <span>☀️</span>
+                        </div>
+                        <h3>Após 15 Dias</h3>
+                        <ul>
+                            <li>Fase final da cicatrização</li>
+                            <li>Continue hidratando</li>
+                            <li>Não tirar casquinhas!!!!</li>
+                            <li>Não use protetor solar</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="care-tips">
+                    <h3>Dicas Importantes</h3>
+                    <div class="tips-grid">
+                        <div class="tip-item">
+                            <span>💧</span>
+                            <span>Beba bastante água</span>
+                        </div>
+                        <div class="tip-item">
+                            <span>🍎</span>
+                            <span>Alimente-se bem</span>
+                        </div>
+                        <div class="tip-item">
+                            <span>😴</span>
+                            <span>Descanse adequadamente</span>
+                        </div>
+                        <div class="tip-item">
+                            <span>⚠️</span>
+                            <span>Não use álcool</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamento Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">Agendar Horário</h2>
+            
+            <!-- Avisos Importantes -->
+            <div class="schedule-alerts">
+                <div class="alert alert-info">
+                    <span>ℹ️</span>
+                    <p><strong>Atenção:</strong> Verifique a disponibilidade no calendário e depois solicite seu agendamento pelo formulário.</p>
+                </div>
+                <div class="alert alert-warning">
+                    <span>⏰</span>
+                    <p><strong>Duração:</strong> Cada sessão tem duração única, então o tatuador vai escolher.</p>
+                </div>
+                <div class="alert alert-success">
+                    <span>🏷️</span>
+                    <p><strong>Cupons:</strong> Tem um cupom? Informe no formulário de solicitação! Ex: "CUPOM5"</p>
+                </div>
+                <div class="alert alert-calendar">
+                    <span>💬</span>
+                    <p><strong>Agendamento:</strong> Você enviará uma mensagem no WhatsApp com sua solicitação.</p>
+                </div>
+            </div>
+            <div class="schedule-content">
+                <!-- Calendário Local (opcional - substitua pelo seu) -->
+                <div class="calendar-booking">
+                    <h3 class="booking-title">Visualize Minha Disponibilidade</h3>
+                    <div class="calendar-placeholder">
+                        <p>📅 Adicione aqui seu calendário personalizado</p>
+                        <p>Use Google Calendar, Outlook ou sistema próprio</p>
+                    </div>
+                    <p class="calendar-note">📅 Use o calendário acima para verificar horários disponíveis e depois envie sua solicitação pelo formulário.</p>
+                </div>
+                
+                <!-- Formulário de Agendamento -->
+                <div class="form-alternative">
+                    <h3 class="booking-title">Solicite seu Agendamento</h3>
+                    <form id="appointmentForm" class="appointment-form">
+                        <div class="form-group">
+                            <label for="appointmentDate">Data Desejada:*</label>
+                            <input type="date" id="appointmentDate" required>
+                            <small><span>🕒</span> Agendamentos com no mínimo 10 dias de antecedência</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="selectedTime">Horário Desejado:</label>
+                            <select id="selectedTime" required>
+                                <option value="">Selecione um horário</option>
+                                <option value="09:30">09:30</option>
+                                <option value="10:30">10:30</option>
+                                <option value="11:30">11:30</option>
+                                <option value="12:30">12:30</option>
+                                <option value="13:30">13:30</option>
+                                <option value="14:30">14:30</option>
+                                <option value="15:30">15:30</option>
+                                <option value="16:30">16:30</option>
+                                <option value="17:30">17:30</option>
+                                <option value="18:30">18:30</option>
+                                <option value="19:30">19:30</option>
+                                <option value="20:30">20:30</option>
+                            </select>
+                            <small><span>🕒</span> Segunda a Sábado - 09:30 às 20:30</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Local:</label>
+                            <select id="location" required>
+                                <option value="estudio">📍 Studio - Endereço do Studio</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientName">Seu Nome:</label>
+                            <input type="text" id="clientName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientEmail">Seu E-mail:</label>
+                            <input type="email" id="clientEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientPhone">Seu WhatsApp:</label>
+                            <input type="tel" id="clientPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tattooDescription">Descrição da Tatuagem:</label>
+                            <textarea id="tattooDescription" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="couponCode">Cupom de Desconto (Opcional):</label>
+                            <input type="text" id="couponCode" placeholder="Ex: EDU10">
+                            <small><span>🏷️</span> Digite um cupom válido para ganhar desconto</small>
+                        </div>
+                        
+                        <!-- Aviso Importante sobre Pagamento -->
+                        <div class="payment-alert">
+                            <div class="alert-icon">
+                                <span>⚠️</span>
+                            </div>
+                            <div class="alert-content">
+                                <h4>⚠️ Importante</h4>
+                                <p>A tatuagem será agendada <strong>após o pagamento do sinal</strong> de R$ 50,00 ou mais (dependendo do tamanho e complexidade da arte).</p>
+                                <p>O pagamento confirma seu compromisso e reserva o horário exclusivamente para você.</p>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Enviar Solicitação por WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tattoo Studio</h3>
+                    <p>Arte que marca sua história</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><a href="#"><span>📱 WhatsApp</span></a></p>
+                    <p><a href="#"><span>📷 Instagram</span></a></p>
+                    <p><a href="#"><span>📍 Localização</span></a></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horário</h4>
+                    <p>Seg-Sáb: 09:30 - 20:30</p>
+                    <p>Domingo: Fechado</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tattoo Studio. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <button class="modal-prev">&lt;</button>
+        <button class="modal-next">&gt;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
